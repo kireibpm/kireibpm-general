@@ -55,9 +55,10 @@ Typ B i C dla jednej rodziny rób jako **osobne** batche po A. Przykład planu: 
 export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 
 # kireibpm-studio – pełny reactor bez testów (~2–3 min), wznowienie: -rf :<artifactId>
-/opt/homebrew/bin/mvn -P 'default,it,!all-in-one' -DskipTests package
+# ZAWSZE ./mvnw (3.9.5) – globalny mvn 3.10 nie startuje z Tycho 4.0.5
+./mvnw -P 'default,it,!all-in-one' -DskipTests package
 # szybki pre-check samego bundles/plugins:
-mvn -f bundles/plugins/pom.xml -DskipTests validate
+./mvnw -f bundles/plugins/pom.xml -DskipTests validate
 
 # kireibpm-ui-designer
 ./mvnw -pl backend/contract,backend/webapp -DskipITs test

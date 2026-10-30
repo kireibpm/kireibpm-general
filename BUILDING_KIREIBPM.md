@@ -153,8 +153,10 @@ Uwaga: w tym repo na Node 22 mogą wyłożyć się stare testy `jest/mock-fs`. D
 
 ```bash
 cd /Users/u298389/kireibpm/kireibpm-org-clone/kireibpm-studio
-/opt/homebrew/bin/mvn -P 'default,it,!all-in-one' -DskipTests package
+./mvnw -P 'default,it,!all-in-one' -DskipTests package
 ```
+
+Uwaga: używaj wrappera `./mvnw` (Maven 3.9.5). Globalny `/opt/homebrew/bin/mvn` 3.10 nie działa z Tycho 4.0.5.
 
 ## Jak odpalać ponownie po błędzie
 
@@ -162,7 +164,7 @@ Jeżeli padnie build Studio, po naprawie wznowisz od miejsca błędu tak:
 
 ```bash
 cd /Users/u298389/kireibpm/kireibpm-org-clone/kireibpm-studio
-/opt/homebrew/bin/mvn -P 'default,it,!all-in-one' -DskipTests package -rf :<artifactId>
+./mvnw -P 'default,it,!all-in-one' -DskipTests package -rf :<artifactId>
 ```
 
 ## Checklista

@@ -43,7 +43,7 @@ To pozwala na rebranding współrzędnych Maven bez dotykania OSGi IDs.
 ### Branding produktu (UI / launcher / installer)
 - Ustawiona nazwa produktu na **„Kirei Studio”**.
 - Ustawiona nazwa launchera/wykonywalnego na **`KireiStudioCommunity`**.
-- Zachowany `product id`: `org.bonitasoft.studio.product` (celowo).
+- Zachowany `product id`: `org.bonitasoft.studio.product` (celowo). *(Uchylone 2026-10-30: konsumenci w kodzie zostały zmigrowane wcześniej, więc product id przechodzi na `org.kireibpm.studio.product` – patrz AGENTS.md pkt 5.)*
 
 Najważniejsze pliki:
 - `README.md` — nazwa projektu.
