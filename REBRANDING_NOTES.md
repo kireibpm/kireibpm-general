@@ -129,7 +129,7 @@ To podejście celowo faworyzuje stabilność builda i kompatybilność Tycho/Ecl
 - cały katalog `kireibpm-scripts`
 
 ### Dodatkowa dokumentacja rozmów
-- Dodany plik `chat_history.md` zawierający rekonstrukcję rozmów i decyzji dotyczących rebrandingu z ostatnich dni (na podstawie dostępnego kontekstu roboczego, commitów i notatek).
+- Dodany plik `chat_history.md` zawierający rekonstrukcję rozmów i decyzji dotyczących rebrandingu z ostatnich dni (na podstawie dostępnego kontekstu roboczego, commitów i notatek). *(Usunięty 2026-10-30 podczas porządków – treść pokryta przez `history.md` i ten dokument; dostępny w historii git.)*
 
 ### Repo URL
 - `https://github.com/kireibpm/kireibpm-general`
