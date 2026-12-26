@@ -27,7 +27,9 @@ Kanoniczna kopia `kireibpm-general` to ta w katalogu głównym workspace. Kopia
 2. **Czerwony gate = stop.** Maksymalnie 2 próby naprawy falloutu własnego batcha. Pre-existing /
    środowiskowe błędy poza zakresem batcha raportuj, nie naprawiaj „przy okazji”.
 3. **Nic nie wychodzi na zewnątrz bez człowieka.** `git push`, `npm publish`, `mvn deploy`, `gh release`,
-   usuwanie gałęzi — wyłącznie po jawnym potwierdzeniu użytkownika w tej samej rozmowie.
+   usuwanie gałęzi — wyłącznie po jawnym potwierdzeniu użytkownika w tej samej rozmowie. Push istniejących,
+   zakończonych batchy wykonuje wyłącznie `KireiHistorian`, po pokazaniu dokładnego remote, gałęzi i zakresu
+   commitów; nigdy nie używa force-pusha. Po wysłaniu raportuje SHA jako punkt powrotu.
 4. **Jeden pisarz kroniki.** `history.md`, `repo.md` i `/memories/repo` edytuje tylko agent `KireiHistorian`.
    Pozostali zwracają raport w formacie poniżej.
 5. **Compat surface zostaje legacy, dopóki nie zdecydowano inaczej:** semantyczne ID `org.bonitasoft.studio.actors.*`,

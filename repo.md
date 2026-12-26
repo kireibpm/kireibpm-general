@@ -1,7 +1,7 @@
 # KireiBPM — dashboard migracji namespace
 
-Aktualizacja: 2026-10-30
-Snapshot: 2026-10-30 (scan-namespace.sh, pliki śledzone przez git)
+Aktualizacja: 2026-12-25
+Snapshot: 2026-12-25 (scan-namespace.sh, pliki śledzone przez git)
 
 ## Legenda
 
@@ -23,18 +23,18 @@ Snapshot: 2026-10-30 (scan-namespace.sh, pliki śledzone przez git)
 
 | Repo | Status | Old | New | Last updated | Notes |
 |---|---|---:|---:|---|---|
-| kireibpm-studio | IN_PROGRESS | 8335 | 34009 | 2026-05-11 | Namespace Java zmigrowany w bundles/plugins; otwarte: bundle-ID `expression.editor` (todo-studio-expression-editor-bundle-id.md), compat surface wg AGENTS.md pkt 5; szczegóły batchy w history.md |
-| kireibpm-web-pages | IN_PROGRESS | 62 | 33 | 2026-02-23 | Dużo danych historycznych |
-| kireibpm-distrib | IN_PROGRESS | 57 | 21 | 2026-02-24 | Pośrednie artefakty dystrybucyjne |
+| kireibpm-studio | IN_PROGRESS | 8337 | 34027 | 2026-11-11 | Namespace Java zmigrowany w bundles/plugins; otwarte: bundle-ID `expression.editor` (todo-studio-expression-editor-bundle-id.md), compat surface wg AGENTS.md pkt 5; szczegóły batchy w history.md |
+| kireibpm-web-pages | IN_PROGRESS | 62 | 44 | 2026-12-25 | Dużo danych historycznych |
+| kireibpm-distrib | IN_PROGRESS | 53 | 27 | 2026-11-11 | Wykluczono legacy `bonita-common` z WAR; szczegóły w history.md. |
 | kireibpm-artifacts-model | IN_PROGRESS | 30 | 1548 | 2026-02-22 | Przewaga nowych refs, zostały legacy |
-| kireibpm-admin-application | IN_PROGRESS | 12 | 34 | 2026-02-24 | Końcowa faza cleanup |
+| kireibpm-admin-application | IN_PROGRESS | 12 | 35 | 2026-11-15 | Końcowa faza cleanup |
 | kireibpm-js-components | IN_PROGRESS | 8 | 119 | 2026-03-12 | Głównie docs/demo/dist |
 | kireibpm-engine | IN_PROGRESS | 6 | 32896 | 2026-03-30 | Pozostałości celowe (validator/test/plugin/bin) |
 | kireibpm-portal-js | IN_PROGRESS | 4 | 389 | 2026-03-12 | Celowy alias kompatybilności |
-| kireibpm-super-admin-application | IN_PROGRESS | 4 | 23 | 2026-02-24 | Końcowa faza cleanup |
-| kireibpm-ui-designer | IN_PROGRESS | 3 | 1054 | 2026-03-15 | Backend/webapp zmigrowany (112 batchy); pozostałe legacy to compat/aliasy; szczegóły w history.md |
-| kireibpm-application-directory | IN_PROGRESS | 2 | 14 | 2026-02-24 | Końcowa faza cleanup |
-| kireibpm-user-application | IN_PROGRESS | 1 | 10 | 2026-02-24 | Końcowa faza cleanup |
+| kireibpm-super-admin-application | IN_PROGRESS | 4 | 25 | 2026-11-11 | Końcowa faza cleanup |
+| kireibpm-ui-designer | IN_PROGRESS | 3 | 1054 | 2026-11-21 | Legacy aliasy lokalnego POM i frontend/yarn.lock znormalizowane; szczegóły w history.md |
+| kireibpm-application-directory | IN_PROGRESS | 2 | 16 | 2026-11-21 | Końcowa faza cleanup |
+| kireibpm-user-application | IN_PROGRESS | 1 | 12 | 2026-11-11 | Końcowa faza cleanup |
 | kireibpm-ui-designer-artifact-builder | READY | 0 | 2387 | 2026-03-30 | Migracja zakończona (58 batchy, old=0); szczegóły w history.md |
 | kireibpm-process-model | TODO | 12162 | 0 | 2026-02-21 | Duży monolit legacy |
 | kireibpm-java-client | TODO | 964 | 0 | 2026-02-21 | Brak nowych refs |
