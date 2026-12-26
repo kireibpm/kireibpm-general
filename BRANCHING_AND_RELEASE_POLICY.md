@@ -84,7 +84,7 @@ Recommended rules:
 - Merge into `main` only after required checks pass.
 - Use `Squash and merge` as the default merge strategy.
 - Keep pull requests focused on one topic.
-- Enable automatic deletion of the source branch after merge.
+- Delete a source branch only after separate explicit user confirmation.
 
 ### Merge Strategy Choice
 
@@ -101,7 +101,7 @@ Default recommendation for KireiBPM:
 Reason:
 
 - branches are short-lived,
-- source branches are deleted after merge,
+- source branches can be deleted after merge with separate explicit confirmation,
 - one PR usually represents one logical change,
 - `main` stays clean and readable.
 
@@ -210,8 +210,8 @@ Recommended GitHub settings:
 - protect `main`
 - require pull request before merge
 - require required CI checks to pass
-- restrict force-pushes
-- automatically delete head branches after merge
+- never force-push
+- do not automatically delete head branches; require separate explicit user confirmation
 - enable `Squash and merge`
 - disable other merge types unless there is a specific reason to allow them
 
@@ -236,7 +236,6 @@ Recommended GitHub settings:
 
 ### Example C: monorepo package release
 
-1. Merge package changes into `master`.
 1. Merge package changes into `main`.
 2. Run the package release workflow manually.
 3. Tag the package as `search-box@1.0.9`.
@@ -258,7 +257,7 @@ The default KireiBPM model is:
 - short-lived `feature/*` and `fix/*` branches with Issue numbers
 - GitHub Issues as the default tracker
 - `Squash and merge` for pull requests
-- automatic deletion of source branches after merge
+- source branch deletion only with separate explicit user confirmation
 - releases and tags created from `main`
 - one shared `MAJOR.MINOR` platform line
 - independent `PATCH` versioning per repository or package
