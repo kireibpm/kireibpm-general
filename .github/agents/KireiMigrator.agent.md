@@ -17,6 +17,7 @@ lista rzeczy poza zakresem. Jeżeli zakres jest niejasny lub obejmuje więcej ni
 ## Twarde ograniczenia
 - Jedno repo, jeden batch, jeden commit. Nie rozszerzaj zakresu „przy okazji”.
 - Nie wykonujesz `git push` ani żadnej publikacji. Commit lokalny – tak, jeśli gate jest zielony.
+- To ograniczenie dotyczy gotowego batcha; oddzielny backup `wip/*` nie jest gotowym batchem i podlega polityce gałęzi oraz odrębnemu zleceniu.
 - Nie commitujesz szumu IDE (`.project`, `.settings/*.prefs`, `.DS_Store`). Dodawaj pliki jawnie:
   `git add -A <ścieżki batcha>`, a po commicie sprawdź `git status --untracked-files=all`, czy nowe
   katalogi `org/kireibpm/...` faktycznie weszły (znany błąd: katalog po relokacji zostaje untracked).

@@ -8,6 +8,8 @@ argument-hint: "<repo> <zakres: pakiet | plugin | rodzina ID | konektor>"
 
 Jeden batch = jedno repo, jeden spójny zakres, jeden zielony gate, jeden commit, jeden raport.
 Zasady nadrzędne: `kireibpm-general/AGENTS.md`.
+Oddzielny backup `wip/*` przy czerwonym lub nieuruchomionym gate nie jest ukończonym batchem;
+obowiązuje go procedura bezpieczeństwa i zatwierdzenia push z polityki gałęzi.
 
 ## 1. Rozpoznanie (bez zmian)
 

@@ -52,6 +52,20 @@ Examples:
 
 Use `fix/*` for both normal bug fixes and urgent production fixes. KireiBPM does not use a separate `hotfix/*` branch type.
 
+### WIP backup branches
+
+- Use a clearly named `wip/<short-description>` branch for a backup of valuable unfinished work,
+  even when its gate is red or not run. A WIP backup is **not** a completed batch or release candidate.
+- Inspect the full intended contents for secrets and non-public data before committing. Exclude secrets,
+  `.DS_Store`, generated/cache files and IDE noise in Studio and process-model. If the intended scope
+  cannot be safely verified or preserved, stop and report the blocker.
+- Preserve existing changes and the original index; when needed use a separate worktree. Record the
+  branch, commit, scope, exclusions, gate and risks in the chronicle.
+- Never merge WIP into `main` without a green gate and required checks; keep `main` protected.
+- Completed green-gate batches are proposed for push independently, without waiting for other repositories.
+  Each push, including WIP, requires showing the exact remote, branch and full commit range and a
+  separate explicit user confirmation in the same conversation. Only KireiHistorian pushes; never force.
+
 ## GitHub Issues
 
 KireiBPM should use GitHub Issues as the default work tracker.
