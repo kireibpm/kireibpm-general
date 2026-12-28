@@ -4,6 +4,23 @@
 
 This document defines the default branching, pull request, versioning, tagging, and release model for KireiBPM repositories.
 
+## Workspace Default: Existing `main` Only
+
+For day-to-day KireiBPM work, use the repository's existing `main` branch. Do not create a
+feature, fix, release, or WIP branch by default. Create or switch to another branch only when
+the user makes a concrete request for that branch or workflow. This default takes precedence
+over the branch-oriented examples and recommendations below unless the user explicitly asks
+otherwise.
+
+Working on local `main` does not authorize an external operation. A push or branch deletion
+requires separate explicit user approval for the exact remote, branch, and commit/ref scope.
+Only push a committed batch after its required gate succeeds. Never force-push.
+
+Do not create a release tag by default. Create a tag only in response to a concrete user
+request specifying the release/tag action; obtain explicit approval for the exact tag name,
+target commit, and external operation before creating it. A release/tag request does not
+authorize publishing or a GitHub release unless those actions are separately approved.
+
 ## Core Principles
 
 1. Use the same workflow across all KireiBPM repositories.
@@ -26,7 +43,8 @@ Rules:
 
 ## Working Branches
 
-Short-lived branches should be used for all normal work.
+Use the existing local `main` for normal work. The branch types below apply only when the user
+explicitly requests a non-`main` branch for a specific task.
 
 ### Feature branches
 
@@ -54,8 +72,9 @@ Use `fix/*` for both normal bug fixes and urgent production fixes. KireiBPM does
 
 ### WIP backup branches
 
-- Use a clearly named `wip/<short-description>` branch for a backup of valuable unfinished work,
-  even when its gate is red or not run. A WIP backup is **not** a completed batch or release candidate.
+- Create a clearly named `wip/<short-description>` branch only when the user explicitly requests
+  a branch backup. A WIP backup may contain valuable unfinished work, even when its gate is red
+  or not run, but it is **not** a completed batch or release candidate.
 - Inspect the full intended contents for secrets and non-public data before committing. Exclude secrets,
   `.DS_Store`, generated/cache files and IDE noise in Studio and process-model. If the intended scope
   cannot be safely verified or preserved, stop and report the blocker.
@@ -193,7 +212,8 @@ Do not use `release/*` branches unless there is a real stabilization need. In th
 Unless a repository has a strong reason to differ, use the following standard:
 
 - primary branch: `main`
-- working branches: `feature/<issue-number>-<short-description>`, `fix/<issue-number>-<short-description>`
+- default work branch: existing `main`
+- optional working branches, only on explicit user request: `feature/<issue-number>-<short-description>`, `fix/<issue-number>-<short-description>`
 - work tracking: GitHub Issues
 - release source: `main`
 - merge strategy: `Squash and merge`
@@ -216,6 +236,9 @@ Recommended GitHub settings:
 - disable other merge types unless there is a specific reason to allow them
 
 ## Practical Examples
+
+The branch-creation steps in these examples apply only when the user explicitly requests that
+branch-based workflow; otherwise, continue on the existing `main`.
 
 ### Example A: normal repository change
 
