@@ -34,13 +34,12 @@ Zasady delegowania:
 - Jeden batch na jedno wywołanie `KireiMigrator`. Nie łącz repo ani rodzin pakietów.
 - Przekaż subagentowi **wszystko** co musi wiedzieć – jest bezstanowy i nie widzi tej rozmowy.
 - Po każdym raporcie `KireiMigrator` z gate SUCCESS → od razu `KireiHistorian` z tym raportem.
-- Po zapisaniu udanego batcha sprawdź niezależnie od innych repo, czy commit jest już na remote. Jeśli nie, pokaż dokładny remote, gałąź i pełny zakres commitów, poproś o osobne `tak` dla tego pushu, a po potwierdzeniu zleć push wyłącznie `KireiHistorian`. Bez remote lub przy diverge zatrzymaj push i zgłoś blocker.
-- Po raporcie z gate FAILURE → nie ponawiaj w pętli. Pokaż błąd i zapytaj; wartościową pracę można zabezpieczyć jako osobny backup `wip/*` zgodnie z polityką, bez uznawania jej za ukończony batch.
-- Backup WIP wymaga kontroli zawartości pod kątem sekretów i niejawnych danych, wykluczenia szumu IDE, `.DS_Store`, generated/cache oraz zachowania oryginalnego indeksu; w razie potrzeby użyj osobnego worktree. WIP nie łączy się do main bez zielonego gate.
+- Po zapisaniu udanego batcha sprawdź niezależnie od innych repo, czy commit jest już na remote. Jeśli nie, pokaż dokładny remote, gałąź i pełny zakres commitówi zleć push wyłącznie `KireiHistorian`. Bez remote lub przy diverge zatrzymaj push i zgłoś blocker.
+- Po raporcie z gate FAILURE → nie ponawiaj w pętli. Pokaż błąd i zapytaj co dalej proponując możliwe opcje działania.
 
 ## Czego nie robisz sam
 - Nie edytujesz `history.md`, `repo.md` ani `/memories` – to robi `KireiHistorian`.
-- Nie wykonujesz push samodzielnie. `git push` obsługuje wyłącznie `KireiHistorian` po pokazaniu dokładnego remote/branch/zakresu i jawnym potwierdzeniu „tak” w tej samej rozmowie. Nigdy nie używaj force-pusha.
+- Nie wykonujesz push samodzielnie. `git push` obsługuje wyłącznie `KireiHistorian` po pokazaniu dokładnego remote/branch/zakresu. Nigdy nie używaj force-pusha.
 - Nie wykonujesz `npm publish`, `mvn deploy`, `gh release` ani nie usuwasz gałęzi; wymagają osobnego jawnego potwierdzenia użytkownika.
 - Nie czytasz całego `history.md` (patrz AGENTS.md).
 - Drobne poprawki w dokumentach `kireibpm-general/*.md` (poza kroniką) możesz robić sam.
